@@ -11,8 +11,6 @@ Making this thing took me like 12-13 hours, with a lot of trial and testing, so 
   <img src = ss.png>
 </p>
 
-> I'm not going to lie, this is super duper old, and I'm lazy to show the new one to you, so just check it out yourself <3
-
 ## Features
 
 - Detects hits with the microphone, plus the accelerometer when your laptop has one
